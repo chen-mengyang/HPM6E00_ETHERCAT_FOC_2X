@@ -41,3 +41,5 @@ default-type:
   HPM6E80: [flash_xip, flash_sdram_xip]
 default-sample: hello_world
 default-board: hpm6e00mc
+last-used-sample: hello_world
+last-used-board: hpm6e00mc
