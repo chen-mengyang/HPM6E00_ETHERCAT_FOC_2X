@@ -134,8 +134,8 @@ void init_adc_bldc_pins(void)
 //OK
 void init_can_pins(MCAN_Type *ptr)
 {
-    HPM_IOC->PAD[IOC_PAD_PF01].FUNC_CTL = IOC_PF01_FUNC_CTL_MCAN0_RXD;
-    HPM_IOC->PAD[IOC_PAD_PF00].FUNC_CTL = IOC_PF00_FUNC_CTL_MCAN0_TXD;
+    HPM_IOC->PAD[IOC_PAD_PC01].FUNC_CTL = IOC_PC01_FUNC_CTL_MCAN0_RXD;
+    HPM_IOC->PAD[IOC_PAD_PC00].FUNC_CTL = IOC_PC00_FUNC_CTL_MCAN0_TXD;
 }
 //OK
 void init_led_pins(void)

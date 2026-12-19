@@ -7,6 +7,10 @@
 > 硬件购买地址：[shop69319031.taobao.com](https://shop69319031.taobao.com)  
 > 开源硬件地址：目前暂未开放，淘宝购买硬件后联系店家索要。
 >
+> 建议使用店主的 FT2232HL 下载器（注：J-Link 下载器必须使用 V12 以上正版，盗版会下载失败）：
+>
+> ![FT2232HL 下载器](doc/img/ft2232_module.jpg)
+>
 > 开发板实物：
 >
 > ![开发板实物](doc/img/board_photo.jpg)

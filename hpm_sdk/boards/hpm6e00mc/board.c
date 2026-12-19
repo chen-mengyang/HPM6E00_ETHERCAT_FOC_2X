@@ -207,7 +207,7 @@ void board_init_led_pins(void)
     gpio_set_pin_output_with_initial(BOARD_LED_RUN_GPIO_CTRL, BOARD_LED_RUN_GPIO_INDEX, BOARD_LED_RUN_GPIO_PIN, board_get_led_gpio_off_level());
     gpio_set_pin_output_with_initial(BOARD_LED_SYS_GPIO_CTRL, BOARD_LED_SYS_GPIO_INDEX, BOARD_LED_SYS_GPIO_PIN, board_get_led_gpio_off_level());
     gpio_set_pin_output_with_initial(BOARD_LED_LINK_M0_GPIO_CTRL, BOARD_LED_LINK_M0_GPIO_INDEX, BOARD_LED_LINK_M0_GPIO_PIN, board_get_led_gpio_off_level());
-    gpio_set_pin_output_with_initial(BOARD_LED_LINK_M0_GPIO_CTRL, BOARD_LED_LINK_M1_GPIO_INDEX, BOARD_LED_LINK_M1_GPIO_PIN, board_get_led_gpio_off_level());
+    gpio_set_pin_output_with_initial(BOARD_LED_LINK_M1_GPIO_CTRL, BOARD_LED_LINK_M1_GPIO_INDEX, BOARD_LED_LINK_M1_GPIO_PIN, board_get_led_gpio_off_level());
 }
 
 void board_led_toggle(void)
