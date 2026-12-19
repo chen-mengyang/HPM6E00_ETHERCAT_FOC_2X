@@ -12,24 +12,24 @@
 我们通过一下网站申请SEGGER Embedded Studio的秘钥。使用期限为1年，大家可以放心使用。  
 网址为https://license.segger.com/hpmicro.cgi  
 首先我们查看我们的MAC地址：这里就直接打开网络管理器里面查找自己的MAC就行。  
-![image](docs/images/segger-activate-01.jpg)
+![image](doc/images/segger-activate-01.jpg)
   
 点开之后，需要注意：  
 1：尽量使用英文或者拼音  
 2：MAC地址需要去掉横岗否则会出现以下失败的原因。  
 3：使用的MAC尽量是你们的有线网卡的MAC地址。  
-![image](docs/images/segger-activate-02.jpg)
+![image](doc/images/segger-activate-02.jpg)
 完成这个之后我们就可以申请到Liscence了，只需要等邮件，一般情况下，五分钟以内你会收到邮件。  
 收到邮件之后，我们会收到以LicRISCV_xxxxxx开头的一串字符我们先做复制，然后打开SEGGER Embedded Studio。  
 找到 ：Tools->Liscense Magement……，如下图所示  
-![image](docs/images/segger-activate-03.jpg)
+![image](doc/images/segger-activate-03.jpg)
 选择新窗口的 ：Activate SEGGER Embedded studio选项  
-![image](docs/images/segger-activate-04.jpg)
+![image](doc/images/segger-activate-04.jpg)
 然后在对话框内输入刚刚复制的Liscence，如下图：  
-![image](docs/images/segger-activate-05.jpg)
+![image](doc/images/segger-activate-05.jpg)
 点击Install Liscense，就可以完成SEGGER Embedded Studio的注册了。  
 注册成功之后，会有这个界面，说明你当前Liscense的戒指日期以及你的MAC地址。  
-![image](docs/images/segger-activate-06.jpg)
+![image](doc/images/segger-activate-06.jpg)
 我们打开SEGGER Embedded Studio的时候，也会在最上面显示你是否注册，注册成功的会显示，Liscense to xxxx-xxxx  
-![image](docs/images/segger-activate-07.jpg)
+![image](doc/images/segger-activate-07.jpg)
   

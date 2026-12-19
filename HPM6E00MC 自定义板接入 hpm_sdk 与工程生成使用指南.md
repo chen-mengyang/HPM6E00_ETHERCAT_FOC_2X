@@ -16,7 +16,7 @@ HPM6E00MC 自定义板接入 hpm_sdk 与工程生成使用指南
 - 主副本（改这里）：C:\Users\21954\Desktop\hpm6e00mc\
 - 编译用副本：D:\sdk_env\hpm_sdk\boards\hpm6e00mc\
 - ⚠️ 改了主副本后必须同步到 sdk_env 里，否则编译不生效。  
-- 新电脑从零搭建环境的完整流程（环境准备 → 装 BSP → 编译烧录）另见《docs/Software_Usage_zh.md》。
+- 新电脑从零搭建环境的完整流程（环境准备 → 生成工程 → 编译烧录）另见根目录 `readme.md`。
 ## 2.接入 SDK 的方式
 
 方式 A：拷入 SDK 的 boards 目录（当前采用）  

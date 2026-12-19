@@ -1,6 +1,6 @@
 先楫PWMv2学习笔记  
-![image](docs/images/pwmv2-notes-01.png)
-![image](docs/images/pwmv2-notes-02.png)
+![image](doc/images/pwmv2-notes-01.png)
+![image](doc/images/pwmv2-notes-02.png)
 HPM_PWM0  
   
   
